@@ -1,0 +1,54 @@
+body,
+html {
+  @apply font-poppins;
+}
+
+h1 {
+  @apply text-[40px] leading-[48px] md:text-[100px] md:leading-[120px] font-semibold;
+}
+
+h1.title {
+  @apply md:text-[72px] md:leading-[80px];
+}
+
+h1.subtitle {
+  @apply text-[26px] leading-[39px] md:text-[50px] md:leading-[75px] text-black font-medium;
+}
+
+h1.alt {
+  @apply font-fasthand font-normal text-[55px] leading-[99.37px] md:text-[134px] md:leading-[242.1px];
+}
+
+h2 {
+  @apply text-[26px] leading-[39px] md:text-[50px] md:leading-[75px] font-medium;
+}
+
+h3 {
+  @apply text-[20px] leading-[30px] md:text-[32px] md:leading-[48px] font-semibold;
+}
+
+h4 {
+  @apply text-[18px] leading-[27px] md:text-[22px] md:leading-[33px] font-bold;
+}
+
+h5 {
+  @apply uppercase text-[12px] leading-[18px] md:text-[16px] md:leading-[24px] font-semibold;
+}
+
+h5 {
+  @apply uppercase text-[12px] leading-[18px] md:text-[14px] md:leading-[21px] font-semibold;
+}
+
+p,
+.rich-content ul,
+.rich-content ol {
+  @apply text-[14px] leading-[28px] md:text-[18px] md:leading-[28px] font-medium;
+}
+
+ul {
+  @apply text-[14px] leading-[28px] md:text-[18px] md:leading-[28px] font-medium;
+}
+
+p.alt {
+  @apply text-[14px] leading-[24px] font-medium;
+}

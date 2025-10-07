@@ -1,0 +1,166 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body,
+html {
+  @apply bg-white text-gray-282828 overflow-x-hidden;
+}
+
+p,
+ul,
+ol {
+  @apply text-gray-828282;
+}
+
+ul,
+ol {
+  @apply pl-[20px];
+}
+
+ul {
+  @apply list-disc;
+}
+ol {
+  @apply list-decimal;
+}
+
+.page-space {
+  @apply max-w-[120rem] mx-auto;
+}
+.page-padding {
+  @apply px-[20px] md:px-[64px] lg:px-[84px];
+}
+
+.hidden-image {
+  @apply pointer-events-none select-none;
+}
+
+/* HEADER LINK */
+.header-link {
+  @apply text-black font-semibold text-[16px] leading-[24px] relative;
+}
+
+.header-link::after {
+  content: "";
+  @apply absolute scale-x-0 transition-transform duration-300 top-full h-[3px] rounded-full w-3/4 bg-gradient-to-r from-red via-[#a855f7] to-blue left-1/2 -translate-x-1/2 mt-[2px];
+}
+.header-link.active::after {
+  @apply scale-x-100;
+}
+
+.header-link:hover::after {
+  @apply scale-x-100;
+}
+
+.header-link.active {
+  @apply scale-x-100;
+}
+
+.menu-link {
+  @apply text-[16px] md:text-[18px] leading-[24px] font-semibold text-black mb-[18px] transition-colors duration-300;
+}
+.menu-link.active {
+  @apply text-blue;
+}
+
+.header-button {
+  @apply text-white bg-red z-[1] overflow-hidden font-semibold text-[16px] leading-[24px] rounded-full px-[29px] md:px-[66px] py-[12px] md:py-[19px] relative;
+}
+
+.header-button::before {
+  content: "";
+  @apply w-full h-full rounded-full left-0 top-0 z-[-1] bg-gradient-to-tr from-red via-[#a855f7] to-blue opacity-0 transition-opacity duration-300 absolute;
+}
+.header-button:hover::before {
+  @apply opacity-100;
+}
+
+.footer-small-link {
+  @apply text-[10px] leading-[22px] text-gray-828282 hover:text-black transition-colors duration-300 mb-[2px] md:mb-0 mr-[16px];
+}
+
+.footer-link {
+  @apply text-[14px] font-medium leading-[42px] md:leading-[28px] transition-colors duration-300 hover:text-red;
+}
+
+.page-padding-top {
+  @apply pt-[clamp(60px,6vh,210px)] md:pt-[clamp(60px,12vh,210px)];
+}
+
+p a.link {
+  @apply capitalize text-red underline decoration-transparent hover:decoration-red transition-colors duration-300;
+}
+.cta1-content ul {
+  @apply list-disc flex flex-col space-y-[4px] pl-[20px] text-gray-828282 font-medium;
+}
+
+.input {
+  @apply outline-none font-medium pb-[6px] border-b border-b-black focus:border-b-blue transition-colors duration-300 placeholder:text-[#BDBDBD] text-[14px] md:text-[18px] leading-[28px];
+}
+.input.invalid {
+  @apply border-b-[#eb5757];
+}
+
+/* WIRED */
+.wired-hr {
+  @apply top-[38px] hidden lg:block absolute h-px border border-dashed border-red border-opacity-25 left-1/2 -translate-x-1/2;
+}
+.wired-icon {
+  @apply w-[54px] h-[54px] md:w-[76px] md:h-[76px] rounded-full flex-shrink-0 bg-red ring-red ring-opacity-25 ring-[6px] md:ring-[12px]  flex flex-col items-center justify-center;
+}
+.wired-vr {
+  @apply w-px h-[60px] mt-[24px] mb-[36px] border border-red border-dashed flex-shrink-0 lg:hidden;
+}
+
+.document h2,
+.document h3,
+.document h4 {
+  @apply text-black font-medium mb-[10px];
+}
+.document h5 {
+  @apply text-black;
+}
+
+.document ul,
+.document ol {
+  @apply flex flex-col space-y-[4px] pl-[20px] text-gray-828282 font-medium my-[12px] text-[16px] md:text-[18px] leading-[28px];
+}
+.document ul {
+  @apply list-disc;
+}
+
+.product-label {
+  @apply py-[4px] px-[16px] text-[#BDBDBD] text-[14px] leading-[21px] font-medium border rounded-[8px] text-right break-words;
+}
+
+.sb::-webkit-scrollbar {
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.sb::-webkit-scrollbar-thumb {
+  @apply bg-gray-828282 cursor-pointer bg-clip-padding;
+  border-right: 5px solid transparent;
+  border-left: 5px solid transparent;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-radius: 15px;
+}
+
+.ct-link {
+  @apply hover:text-red transition-colors duration-300;
+}
+
+section:not(.without-space) {
+  @apply px-[20px] md:px-[64px] lg:px-[84px];
+}
+
+blockquote {
+  @apply text-[18px] md:text-[20px] border-l-[4px] pl-[20px] border-l-red font-medium;
+}
+
+.rich-content p:empty {
+  @apply h-[40px];
+}
